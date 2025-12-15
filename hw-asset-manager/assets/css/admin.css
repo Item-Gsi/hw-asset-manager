@@ -1,0 +1,19 @@
+.hwam-media-list {
+	margin-top: 8px;
+	font-size: 13px;
+}
+
+.hwam-frontend-table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.hwam-frontend-table th,
+.hwam-frontend-table td {
+	border: 1px solid #ccc;
+	padding: 6px;
+}
+
+.hwam-frontend-table th {
+	background: #f5f5f5;
+}

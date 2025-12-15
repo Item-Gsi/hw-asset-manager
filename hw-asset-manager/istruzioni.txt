@@ -1,0 +1,18 @@
+hw-asset-manager/
+│
+├── hw-asset-manager.php
+├── uninstall.php
+│
+├── includes/
+│   ├── class-hwam-plugin.php
+│   ├── class-hwam-admin.php
+│   ├── class-hwam-frontend.php
+│   ├── class-hwam-list-table.php
+│   └── class-hwam-logger.php
+│
+├── assets/
+│   ├── css/
+│   │   └── admin.css
+│   └── js/
+│       ├── admin.js
+│       └── frontend.js
